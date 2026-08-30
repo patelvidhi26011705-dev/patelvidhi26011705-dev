@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.bg-image{
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+}
+
+/* Dark Overlay */
+.bg-image::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.4);
+}
+
+/* Top Left Logo */
+.logo{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 24px;
+    z-index: 1;
+}
+
+/* Center Content */
+.main-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 1;
+}
+
+.main-content h1{
+    font-size: 70px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+
+    animation: fadeIn 2s ease;
+}
+
+.main-content hr{
+    width: 250px;
+    margin: auto;
+    border: 1px solid white;
+    margin-bottom: 20px;
+}
+
+.main-content p{
+    font-size: 22px;
+}
+
+/* Bottom Left */
+.footer-text{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 18px;
+    z-index: 1;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
